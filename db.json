@@ -1,0 +1,45 @@
+{
+  "events": [
+    {
+      "id": "e52b",
+      "name": "Agnal",
+      "phone": "7689098790",
+      "eventType": "Fashion Show",
+      "destination": "City Convention Center",
+      "date": "2025-11-26"
+    },
+    {
+      "name": "Ashna kunju",
+      "phone": "7980908990",
+      "eventType": "Baby Shower",
+      "destination": "Garden Venue",
+      "date": "2025-11-20",
+      "id": "8c7e"
+    },
+    {
+      "name": "Aleena",
+      "phone": "7890986756",
+      "eventType": "Wedding Celebration",
+      "destination": "City Convention Center",
+      "date": "2025-12-04",
+      "id": "9e92"
+    },
+    {
+      "id": "94ed",
+      "name": "Amal",
+      "phone": "7812123456",
+      "eventType": "Corporate Event",
+      "destination": "City Convention Center",
+      "date": "2025-11-14"
+    }
+  ],
+  "messages": [
+    {
+      "id": "b6fe",
+      "name": "Amal",
+      "email": "amal@gmail.com",
+      "message": "asbckshckhahca",
+      "date": "11/5/2025, 9:51:44 AM"
+    }
+  ]
+}
